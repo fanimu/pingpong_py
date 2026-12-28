@@ -27,7 +27,7 @@ class Player(GameSprite):
 
 
 #game scene:
-back = (200, 255, 255) #background color (background)
+back = (100, 255, 255) #background color (background)
 win_width = 600
 win_height = 500
 window = display.set_mode((win_width, win_height))
